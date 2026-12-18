@@ -1,15 +1,30 @@
-## Hi, I'm Shagun Mishra
+# Hi, I'm Shagun Mishra
 
-Web developer based in India, building WordPress/Elementor sites and React/Next.js apps.
+**Full Stack Developer in Bangalore, India.** 3+ years of experience and 50+ live websites for clients in Australia, the UAE, Saudi Arabia, the US and India.
 
-- Currently working on client sites (WordPress, WooCommerce) and personal React/Next.js projects
-- Comfortable across the stack: PHP, HTML/CSS/JavaScript, React, Next.js, Node.js, Tailwind CSS
-- Portfolio: shagunporfolio.vercel.app
-- LinkedIn: linkedin.com/in/shagun-mishra-0703b5269
+I build complete products in React.js, Next.js, TypeScript, Node.js and PostgreSQL, from the interface to the database and the release pipeline. I also build 3D and animated front ends with Three.js and GSAP.
 
-### A few things here
+[Portfolio](https://shagunmishra.vercel.app) | [LinkedIn](https://www.linkedin.com/in/shagunmishra-dev/) | [Medium](https://medium.com/@shagunafs23)
 
-- `porfolio` - my personal portfolio site
-- `Request-Quote-plugin` - a WordPress plugin adding a "Request a Quote" flow to WooCommerce stores
-- `finance-tracker` - a Next.js personal finance tracker
-- `unstop` - a Next.js dashboard built with Tailwind CSS and shadcn/ui
+## Stack
+
+- **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS, Vite, accessibility (WCAG), Core Web Vitals
+- **Backend and data:** Node.js, Express.js, REST APIs, PostgreSQL, MySQL, Prisma, NextAuth
+- **Testing and delivery:** Vitest, Playwright, GitHub Actions, CI/CD, Vercel, Cloudways
+- **3D and motion:** Three.js, React Three Fiber, WebGL, GLSL shaders, GSAP
+- **AI:** retrieval-augmented generation, model routing, prompt engineering, Claude Code, OpenAI Codex
+- **CMS and commerce:** WordPress (custom themes and plugins), Elementor, WooCommerce, Razorpay
+
+## Selected projects
+
+| Project | What it is | Live |
+| --- | --- | --- |
+| HR Management Portal | Recruiting portal with candidate stages, interviews and stage history. GitHub Actions blocks any deploy that fails its tests. | [Open](https://hr-management-portal-seven.vercel.app) |
+| School Fees Portal | Student ledgers, online payments, QR-verified PDF receipts, bank reconciliation and a hash-chained audit log. | [Open](https://school-fees-portal-self.vercel.app) |
+| LLM Live | AI question answering that routes each question to up to 3 of 13 tools, picks a model by difficulty and fact-checks the answer. | [Open](https://llm-live.vercel.app) |
+| HireNova | Job search platform with ATS resume scoring, openings from six sources and a resume builder. | [Open](https://gethirenova.vercel.app) |
+| Orbit | SaaS starter with analytics, CRM, teams and roles and a public REST API, covered by 393 automated checks. | [Open](https://orbit-saas-kit.vercel.app) |
+
+## Writing
+
+I write on Medium: [medium.com/@shagunafs23](https://medium.com/@shagunafs23)
